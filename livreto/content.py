@@ -58,6 +58,19 @@ HERO = {
 CREDO = ('Da primeira cotação ao termo de conclusão, cada etapa fica registrada — e o que '
          'você vai <span class="g">precisar provar depois</span> sai assinado, não combinado.')
 
+# ---------------------------------------------------------------- vídeo (entra logo abaixo do credo)
+# Vídeo narrado de ~50 s, 16:9 no desktop e 9:16 no celular. Feito pelo motor de vídeo do ERP
+# (repo seucondominio: livreto/video/marca-acompanhaobra/ + video_engine/), na marca do acompanhaobra,
+# e hospedado na CDN do ERP. O roteiro só diz o que este livreto diz (os ⛔ do cabeçalho valem para a
+# narração também). Refez o vídeo? Rode lá `bash livreto/video/render.sh marca-acompanhaobra subir`
+# e cole aqui o dict que ele imprime.
+VIDEO = {
+    "h":        "https://d8odo0nidtkh4.cloudfront.net/wysiwyg_sistema/images/2026/11/15/20/livreto-marca-acompanhaobra-h-qbbiexbw.mp4",
+    "poster_h": "https://d8odo0nidtkh4.cloudfront.net/wysiwyg_sistema/images/2026/11/15/20/livreto-marca-acompanhaobra-poster_h-qbbiexbw.jpg",
+    "v":        "https://d8odo0nidtkh4.cloudfront.net/wysiwyg_sistema/images/2026/11/15/20/livreto-marca-acompanhaobra-v-qbbiexbw.mp4",
+    "poster_v": "https://d8odo0nidtkh4.cloudfront.net/wysiwyg_sistema/images/2026/11/15/20/livreto-marca-acompanhaobra-poster_v-qbbiexbw.jpg",
+}
+
 # ---------------------------------------------------------------- storyboards
 # (chave, capítulo-cor, título, [(cena, título, legenda)])
 BOARDS = {
