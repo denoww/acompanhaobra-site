@@ -518,16 +518,15 @@ def build():
             f'<a href="{C.SITE}/privacidade">Privacidade</a></span>'
             f'<span>Livreto v{hoje} · {sha}</span></div></footer>')
 
-    desc = ("Livreto do acompanhaobra: controle da obra do condomínio e da reforma de unidade pela "
-            "NBR 16280. Cotação por link, contrato e aditivo assinados, etapas com prazo, medição "
-            "com INSS retido e EFD-Reinf, fiscalização e painel. R$ 79 por mês, a primeira obra é grátis.")
+    desc = ("Livreto do acompanhaobra: obra do condomínio e reforma de unidade pela NBR 16280, "
+            "com cotação, contrato, etapas e medição. A primeira obra é grátis.")
     url = f"{C.SITE}/livreto/"
     head = f'''<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Livreto do acompanhaobra — controle de obra do contrato ao termo de conclusão</title>
+<title>Livreto acompanhaobra — controle de obra de condomínio</title>
 <meta name="description" content="{desc}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
