@@ -41,7 +41,7 @@
 <style>
 /* =========================================================================
    acompanhaobra — sistema visual
-   Gramática herdada do baterponto-site (que herdou da apple.com):
+   Gramática herdada da apple.com:
    superfícies alternando (branco → névoa → preto), display grande com tracking
    NÃO-monotônico, peso 600 (nunca 700), pill 980px, cards sem sombra, e
    movimento de 30px em 900ms que dispara uma vez.
@@ -169,7 +169,7 @@ section[id]{scroll-margin-top:64px}
 @media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}}
 
 /* hero: no mobile o texto vive em campo sólido e a foto vai INTEIRA embaixo.
-   Foto de fundo atrás de texto no celular vira borrão — cicatriz do baterponto. */
+   Foto de fundo atrás de texto no celular vira borrão. */
 .hero{padding:96px 0 0}
 .hero .lead{margin-bottom:0}
 .heroimg{margin-top:56px;border-radius:0}
@@ -182,7 +182,7 @@ section[id]{scroll-margin-top:64px}
 @media(max-width:860px){.heroimg img{max-height:420px;object-position:center 24%}}
 
 /* ── faixa: foto full-bleed sangrando a largura toda ─────────────────────
-   Inspirada no `.faixa` do baterponto, mas SIMPLIFICADA: lá são dois arquivos
+   Faixa de foto, SIMPLIFICADA: lá são dois arquivos
    e `<picture>` com art direction; aqui é um arquivo só. Deu pra simplificar
    porque a cena é o PRÉDIO, sem rosto nenhum — então o corte no mobile não
    corre o risco de decapitar ninguém (a cicatriz do hero, no CLAUDE.md).
@@ -699,7 +699,10 @@ details p{margin:14px 0 0;color:var(--tinta-2);max-width:70ch}
 
     <details><summary>Preciso trocar o sistema que já uso?</summary>
       <p>Não. O acompanhaobra é o módulo de obras do Seu Condomínio, e pode ser contratado por quem já usa o sistema inteiro ou por quem só quer a parte de obras. O empreiteiro é o mesmo cadastro de fornecedor do financeiro, então não há planilha paralela.</p></details>
-  </div>
+  
+    <h3 style="margin:48px 0 12px">Para ler antes de decidir</h3>
+    <ul style="margin:0;padding-left:20px;line-height:1.9;font-size:17px"><li><a href="https://blog.acompanhaobra.app/nbr-16280-reforma-em-apartamento-sem-virar-cartorio">NBR 16280: reforma em apartamento sem virar cartório</a></li><li><a href="https://blog.acompanhaobra.app/art-e-rrt-qual-documento-vem-de-qual-profissional">ART e RRT: qual documento vem de qual profissional</a></li><li><a href="https://blog.acompanhaobra.app/como-pedir-orcamento-de-obra-e-apresentar-ao-cliente-sem-planilha">Como pedir orçamento de obra e apresentar ao cliente sem planilha</a></li></ul>
+</div>
 </section>
 
 <section id="falar">
