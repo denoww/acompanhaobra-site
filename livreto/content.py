@@ -43,6 +43,9 @@ Fonte da verdade factual, nesta ordem de precedência:
 from pathlib import Path
 
 WA = "https://wa.me/" + (Path(__file__).parent.parent / ".whatsapp").read_text().strip()
+# O mesmo número, legível, pra quem está com o PDF impresso na mão: "(62) 9304-3053".
+_tel = WA.rsplit("/", 1)[1][2:]   # sem o 55
+WA_LEGIVEL = f"({_tel[:2]}) {_tel[2:-4]}-{_tel[-4:]}"
 WA_TXT = "?text=Ol%C3%A1%21%20Vi%20o%20livreto%20do%20acompanhaobra%20e%20quero%20conhecer."
 SITE = "https://www.acompanhaobra.app"
 

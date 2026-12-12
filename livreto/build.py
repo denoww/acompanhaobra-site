@@ -293,6 +293,7 @@ img{display:block;max-width:100%}
 .cta{text-align:center;padding:clamp(88px,11vw,140px) 24px;background:
   radial-gradient(1100px 560px at 50% 0%,rgba(124,58,237,.5),transparent 65%),#0b0a0e;color:var(--claro)}
 .cta h2{font-size:clamp(30px,3vw+12px,52px);color:#fff;max-width:18ch;margin:0 auto}
+.cta .contato-print{display:none}
 .cta p{margin:20px auto 0;max-width:52ch;font-size:19px;line-height:1.5;color:var(--claro-2)}
 .dl{text-align:center;padding:clamp(64px,8vw,96px) 24px;background:var(--nevoa)}
 .dl h2{font-size:30px}
@@ -333,7 +334,16 @@ img{display:block;max-width:100%}
   /* 3. só nas unidades atômicas — NUNCA por capítulo (gera página quase vazia) */
   .fc,.bp,.plano,.nao,.tile,.setor,.board,.check li{break-inside:avoid}
   .nav,.dl,.btns{display:none!important}
+  /* o botão do WhatsApp some no papel: sem esta linha o PDF sai sem contato nenhum */
+  .cta .contato-print{display:block!important;color:#fff;font-weight:600}
+  .cta{break-inside:avoid;padding:32px 24px}
+  footer{padding-top:14px!important;padding-bottom:14px!important}
+  /* foto inteira não cabia no que sobra da página 1 e pulava pra 2, deixando a capa vazia */
+  .hero-stage{margin-top:28px}
+  .hero-stage img{aspect-ratio:auto;height:95mm}
   .cap{padding:28px 0}
+  /* rótulo do capítulo não fica órfão no pé da página, longe do título */
+  .eyebrow{display:block;break-after:avoid}
   .hero{padding-top:36px}
   .credo{padding:44px 24px}
   body{font-size:11.5pt}
@@ -498,6 +508,7 @@ def build():
   <h2 class="rev">{h2}</h2>
   <p class="rev">{p}</p>
   <div class="btns rev"><a class="btn btn-branco" href="{WA}">{wa_svg} Falar no WhatsApp</a></div>
+  <p class="contato-print"><a href="{WA}">WhatsApp {C.WA_LEGIVEL}</a> · <a href="{C.SITE}">{C.SITE.split("//")[1]}</a></p>
 </section>'''
 
     dl = '''<section class="dl">
